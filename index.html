@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Help support our Jaguars</title>
+  <meta name="description" content="Donate directly to the team or support by purchasing a shirt." />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <main class="main" role="main">
+    <section class="panel">
+      <h1 class="title">Help support our Jaguars</h1>
+
+      <h2 class="subtitle">Donate directly to the team</h2>
+      <div class="button-row" role="group" aria-label="Donation options">
+        <button class="btn ghost" data-key="custom">Custom</button>
+        <button class="btn" data-key="1">$1</button>
+        <button class="btn" data-key="5">$5</button>
+        <button class="btn" data-key="10">$10</button>
+      </div>
+
+      <div class="or">OR</div>
+
+      <h2 class="subtitle">Help support the Jaguars by purchasing a shirt</h2>
+      <button class="btn shop" id="shopBtn">Go to shop</button>
+
+      <p class="note">We’ll connect these buttons to the team’s official checkout and shop soon. No payment is taken on this page.</p>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden>
+    <span id="toast-text">Link not connected yet.</span>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
